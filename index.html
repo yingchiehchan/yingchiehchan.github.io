@@ -88,6 +88,10 @@
     .pub-authors{font-size:0.77rem;color:var(--muted);margin-top:3px}
     .pub-authors strong{color:var(--dark)}
     .pub-right{text-align:right}
+    .pub-title a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+    .pub-title a:hover{color:var(--blue);border-bottom-color:var(--blue)}
+    .pub-finding{font-size:0.8rem;color:var(--gray);line-height:1.6;margin-top:6px}
+    .pub-topic{display:inline-block;font-size:0.64rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
     .pub-journal{font-size:0.77rem;color:var(--blue);font-style:italic}
     .pub-year{font-size:0.74rem;color:var(--muted);margin-top:2px}
     .view-all{margin-top:20px}
@@ -170,7 +174,7 @@
     <li><a href="#research">Research</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#teaching">Teaching</a></li>
-    <li><a href="#publications">Publications</a></li>
+    <li><a href="publications.html">Publications</a></li>
     <li><a href="#awards">Awards</a></li>
     <li><a href="group.html">Group</a></li>
     <li><a href="services.html">Service</a></li>
@@ -186,7 +190,7 @@
   <a href="#education">Education</a>
   <a href="#experience">Experience</a>
   <a href="#teaching">Teaching</a>
-  <a href="#publications">Publications</a>
+  <a href="publications.html">Publications</a>
   <a href="#awards">Awards</a>
   <a href="group.html">Group</a>
   <a href="services.html">Service</a>
@@ -241,35 +245,42 @@
       <div class="rcard" onclick="openModal('modal-views')">
         <div class="rcard-num">01</div>
         <h3>Window Views &amp; Visual Comfort</h3>
-        <p>Quantifying what makes a window view satisfying — nature content, VR experiments, and novel metrics including the View Clarity Index.</p>
+        <p>Turning view quality into a measurable criterion — view-content metrics, VR experiments on dynamic views, and a ray-casting workflow that captures what each occupant actually sees.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-daylight')">
         <div class="rcard-num">02</div>
         <h3>Daylighting &amp; Shading Control</h3>
-        <p>Automated venetian blind and roller shade strategies that balance daylight availability, glare protection, and building energy use.</p>
+        <p>From automated blinds and roller shades to photosensor placement and early-design guidelines for window layouts that balance daylight, glare, and energy.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-energy')">
         <div class="rcard-num">03</div>
         <h3>Building Thermal Performance</h3>
-        <p>Thermal load simulation, OTTV workflows, and the impact of weather forecast uncertainty on building energy predictions.</p>
+        <p>Load prediction under uncertainty — weather-forecast errors, Bayesian deep learning for cooling loads, and OTTV workflows for shaded façades.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-iaq')">
         <div class="rcard-num">04</div>
         <h3>Indoor Air Quality</h3>
-        <p>Kitchen hood performance under varying ventilation configurations, combining simulation and field measurement.</p>
+        <p>How kitchen hoods, window position, and ventilation openings shape pollutant exposure after cooking, using validated CFD and field measurement.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
-      <div class="rcard" onclick="openModal('modal-smart')" style="grid-column:1 / -1">
+      <div class="rcard" onclick="openModal('modal-smart')">
         <div class="rcard-num">05</div>
-        <h3>Urban Microclimate</h3>
-        <p>Simulation of how building materials, ground cover, and urban vegetation affect outdoor thermal comfort and pedestrian-level conditions.</p>
+        <h3>Urban Microclimate &amp; Urban Form</h3>
+        <p>How materials, trees, and block-scale urban form shape outdoor thermal comfort, solar energy potential, and walkable streets in dense, hot-humid cities.</p>
+        <span class="rcard-more">Read more</span>
+      </div>
+
+      <div class="rcard" onclick="openModal('modal-ai')">
+        <div class="rcard-num">06</div>
+        <h3>AI &amp; Digital Twins for Buildings</h3>
+        <p>Deep learning and computer vision for load forecasting with quantified uncertainty, window-view analysis, defect detection, and digital twins for smart campus operation.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
@@ -321,27 +332,27 @@
 <div class="sec alt" id="publications">
   <div class="sec-inner">
     <div class="sec-title">Selected Publications</div>
-    <div class="pub-yr-bar">Recent Highlights</div>
+    <div class="pub-yr-bar">Highlights by Research Area</div>
 
     <div class="pub-item">
-      <div><div class="pub-title">A ray-casting workflow for extraction of occupant perspective views from recorded window view footage</div><div class="pub-authors">Simeon N. Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2026)</div></div>
-      <div class="pub-right"><div class="pub-journal">Building and Environment</div><div class="pub-year">297, 114578</div></div>
-    </div>
-    <div class="pub-item">
-      <div><div class="pub-title">Daylighting assessment of window layouts and architectural elements in early design stages</div><div class="pub-authors">Cong Thanh Do, Nguyen Thi Thuy Dung, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div></div>
-      <div class="pub-right"><div class="pub-journal">Scientific Reports</div><div class="pub-year">15, 39507</div></div>
-    </div>
-    <div class="pub-item">
-      <div><div class="pub-title">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</div><div class="pub-authors">Simeon N. Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div></div>
+      <div><div class="pub-topic">Window Views</div><div class="pub-title"><a href="https://doi.org/10.1016/j.buildenv.2024.112303" target="_blank" rel="noopener">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</a></div><div class="pub-authors">Simeon N. Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">In a VR study with 50 participants and 50 recorded urban views, movement felt right when 2–8% of the view changed per frame; restaurants and offices tolerate more movement than living rooms.</div></div>
       <div class="pub-right"><div class="pub-journal">Building and Environment</div><div class="pub-year">267A, 112303</div></div>
     </div>
     <div class="pub-item">
-      <div><div class="pub-title">Impact of weather forecasting uncertainty on building thermal load predictions</div><div class="pub-authors">Cong Thanh Do, Simeon N. Ingabo, Non Phichetkunbodee, Kuan-Chun Shih, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div></div>
+      <div><div class="pub-topic">Daylighting</div><div class="pub-title"><a href="https://doi.org/10.1038/s41598-025-23389-x" target="_blank" rel="noopener">Daylighting assessment of window layouts and architectural elements in early design stages</a></div><div class="pub-authors">Cong Thanh Do, Nguyen Thi Thuy Dung, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Across 1,872 simulated cases, window-to-wall ratio and glazing transmittance shifted spatial daylight autonomy from 40% to 100%, giving early-design guidance on window layout.</div></div>
+      <div class="pub-right"><div class="pub-journal">Scientific Reports</div><div class="pub-year">15, 39507</div></div>
+    </div>
+    <div class="pub-item">
+      <div><div class="pub-topic">Building Thermal Performance</div><div class="pub-title"><a href="https://doi.org/10.1016/j.jobe.2025.113366" target="_blank" rel="noopener">Impact of weather forecasting uncertainty on building thermal load predictions</a></div><div class="pub-authors">Cong Thanh Do, Simeon N. Ingabo, Non Phichetkunbodee, Kuan-Chun Shih, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Solar irradiation and temperature forecast errors dominate load-prediction error; solar errors alone can overestimate daily cooling demand by up to 31%, an effect largely damped by shading.</div></div>
       <div class="pub-right"><div class="pub-journal">J. Building Engineering</div><div class="pub-year">111, 113366</div></div>
     </div>
     <div class="pub-item">
-      <div><div class="pub-title">Is Virtual Reality an Effective Experimental Tool for Window View Studies with Dynamic Content Involved?</div><div class="pub-authors">Simeon N. Ingabo, Gan-Quan Sheng, Lin-Na Chiang, Wei-Che Yen, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2024)</div></div>
-      <div class="pub-right"><div class="pub-journal">Leukos</div><div class="pub-year">1–24</div></div>
+      <div><div class="pub-topic">Indoor Air Quality</div><div class="pub-title"><a href="https://doi.org/10.1016/j.jobe.2024.111721" target="_blank" rel="noopener">Assessing the impact of kitchen hoods and ventilation openings on indoor air quality post-cooking</a></div><div class="pub-authors">Shou-Wang Chen, Chao-Yen Chang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Opening both front and back doors removes over 95% of residual cooking pollutants within 10 minutes, while keeping the hood running after cooking does not necessarily help.</div></div>
+      <div class="pub-right"><div class="pub-journal">J. Building Engineering</div><div class="pub-year">100, 111721</div></div>
+    </div>
+    <div class="pub-item">
+      <div><div class="pub-topic">Urban Microclimate</div><div class="pub-title"><a href="https://doi.org/10.1016/j.uclim.2024.102184" target="_blank" rel="noopener">Sensitivity analysis of building material, ground material, and tree parameters in microclimate simulations</a></div><div class="pub-authors">Anh-Vu Le, Oi-Man Hip, Shun-Yu Yang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2024)</div><div class="pub-finding">Validated against field data in Taipei, soil moisture most affects simulated air temperature, while wall reflectivity and ground albedo dominate mean radiant temperature.</div></div>
+      <div class="pub-right"><div class="pub-journal">Urban Climate</div><div class="pub-year">58, 102184</div></div>
     </div>
 
     <div class="view-all"><a href="publications.html">View all publications</a></div>
@@ -402,8 +413,9 @@
     <div class="modal-pubs">
       <h4>Key Publications</h4>
       <div class="modal-pub-item"><div class="pt">A ray-casting workflow for extraction of occupant perspective views from recorded window view footage</div><div class="pj">Building and Environment, 297, 114578 (2026)</div></div>
+      <div class="modal-pub-item"><div class="pt">Evaluation of dynamic window views using video semantic segmentation and frame differencing</div><div class="pj">Journal of the Chinese Institute of Civil and Hydraulic Engineering, 38(4), 373–386 (2026)</div></div>
       <div class="modal-pub-item"><div class="pt">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</div><div class="pj">Building and Environment, 267A, 112303 (2025)</div></div>
-      <div class="modal-pub-item"><div class="pt">Is Virtual Reality an Effective Experimental Tool for Window View Studies with Dynamic Content Involved?</div><div class="pj">Leukos, 1–24 (2024)</div></div>
+      <div class="modal-pub-item"><div class="pt">Is Virtual Reality an Effective Experimental Tool for Window View Studies with Dynamic Content Involved?</div><div class="pj">LEUKOS, 20(4), 411–434 (2024)</div></div>
       <div class="modal-pub-item"><div class="pt">Evaluating the impact of bird collisions prevention glazing pattern design on window views</div><div class="pj">Building and Environment, 259, 111657 (2024)</div></div>
       <div class="modal-pub-item"><div class="pt">Evaluation of window view preference using quantitative and qualitative factors of window view content</div><div class="pj">Building and Environment, 213, 108886 (2022)</div></div>
       <div class="modal-pub-item"><div class="pt">View clarity index: A new metric to evaluate clarity of view through window shades</div><div class="pj">Building and Environment, 90, 206–214 (2015)</div></div>
@@ -446,6 +458,7 @@
     <p class="modal-caption">Probability distributions of cooling demand uncertainty caused by biased forecasting errors in temperature, wind speed/direction, relative humidity, and solar irradiation. (Do, Ingabo, Phichetkunbodee, Shih &amp; Chan, Journal of Building Engineering, 2025)</p>
     <div class="modal-pubs">
       <h4>Key Publications</h4>
+      <div class="modal-pub-item"><div class="pt">Quantifying uncertainties in cooling load predictions by using dropout as a Bayesian approximation</div><div class="pj">Energy Reports, 16, 109953 (2026)</div></div>
       <div class="modal-pub-item"><div class="pt">Impact of weather forecasting uncertainty on building thermal load predictions</div><div class="pj">Journal of Building Engineering, 111, 113366 (2025)</div></div>
       <div class="modal-pub-item"><div class="pt">A simulation-based workflow to calculate OTTV when implementing daylighting-oriented shading control</div><div class="pj">Journal of Building Engineering, 84, 108616 (2024)</div></div>
       <div class="modal-pub-item"><div class="pt">Sensitivity analysis of building material, ground material, and tree parameters in microclimate simulations</div><div class="pj">Urban Climate, 58, 102184 (2024)</div></div>
@@ -479,16 +492,42 @@
 <div class="modal-overlay" id="modal-smart" onclick="closeOnOverlay(event,'modal-smart')">
   <div class="modal">
     <button class="modal-close" onclick="closeModal('modal-smart')">✕</button>
-    <p class="modal-kicker">Urban Microclimate</p>
-    <h3>Urban Microclimate &amp; Outdoor Thermal Comfort</h3>
+    <p class="modal-kicker">Urban Microclimate &amp; Urban Form</p>
+    <h3>Urban Microclimate, Urban Form &amp; Outdoor Comfort</h3>
     <p class="modal-desc">The thermal conditions experienced at street level are shaped by a complex interplay of building geometry, surface materials, ground cover, and urban vegetation. Our research uses <strong>microclimate simulation</strong> to understand and improve outdoor thermal comfort in urban settings — with a particular focus on campus and public space design in hot-humid climates.<br/><br/>
-    A key contribution is a systematic <strong>sensitivity analysis</strong> of simulation input parameters (Urban Climate, 2024): we evaluated how building facade materials, ground surface types, and tree characteristics each affect pedestrian mean radiant temperature and outdoor thermal comfort indices. A companion study quantified the <strong>potential of trees</strong> to increase thermally comfortable hours in campus public spaces (Energy Reports, 2023).</p>
+    A key contribution is a systematic <strong>sensitivity analysis</strong> of simulation input parameters (Urban Climate, 2024): we evaluated how building facade materials, ground surface types, and tree characteristics each affect pedestrian mean radiant temperature and outdoor thermal comfort indices. A companion study quantified the <strong>potential of trees</strong> to increase thermally comfortable hours in campus public spaces (Energy Reports, 2023).<br/><br/>
+    Moving to the city scale, we converted GIS data for <strong>1,548 urban blocks in Taipei</strong> into 3D models to examine how block morphology affects rooftop and façade <strong>solar energy generation potential</strong> under different floor-area-ratio conditions (Sustainable Cities and Society, 2026). Ongoing NSTC-funded work develops a <strong>generative urban-form design framework</strong> that integrates building energy and microclimate, and assesses the quality of <strong>inclusive walking environments</strong> — pedestrian verandas, streetscapes, and bikeability — in Taipei.</p>
     <div class="modal-figure"><img src="images/microclimate-fig1.jpg" alt="Sensitivity analysis process overview"/></div>
     <p class="modal-caption">Sensitivity analysis process overview: parameter categories (building wall, soil &amp; ground, tree), case study designs, and microclimate evaluation metrics. (Le, Hip, Yang &amp; Chan, Urban Climate, 2024)</p>
     <div class="modal-pubs">
       <h4>Key Publications</h4>
+      <div class="modal-pub-item"><div class="pt">Density-dependent effects of urban morphology on solar energy generation potential at the block scale: A case study of Taipei</div><div class="pj">Sustainable Cities and Society, 153, 108149 (2026)</div></div>
       <div class="modal-pub-item"><div class="pt">Sensitivity analysis of building material, ground material, and tree parameters in microclimate simulations</div><div class="pj">Urban Climate, 58, 102184 (2024)</div></div>
       <div class="modal-pub-item"><div class="pt">The potential of a tree to increase comfort hours in campus public space design</div><div class="pj">Energy Reports, 9, 184–193 (2023)</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- AI & Digital Twins -->
+<div class="modal-overlay" id="modal-ai" onclick="closeOnOverlay(event,'modal-ai')">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('modal-ai')">✕</button>
+    <p class="modal-kicker">AI &amp; Digital Twins</p>
+    <h3>AI &amp; Digital Twins for Buildings</h3>
+    <p class="modal-desc">Data-driven methods let buildings be monitored, predicted, and controlled around the people who use them. Our group applies <strong>machine learning and computer vision</strong> across building operation, occupant experience, and facility management.<br/><br/>
+    For operation, we developed an <strong>artificial neural network with Monte Carlo dropout</strong> that forecasts day-ahead cooling loads together with their uncertainty, supporting chiller scheduling and ice-storage control (Energy Reports, 2026), building on industry-partnered NSTC projects on chiller optimization under uncertainty and <strong>personalized thermal comfort</strong> using meta-learning and real-time clothing recognition. For occupant experience, <strong>semantic segmentation and frame differencing</strong> of window-view video quantify view content and movement (Building and Environment, 2025; JoCICHE, 2026). For facility management, we optimized <strong>deep learning models for rapid rust identification</strong> (JAABE, 2026), contributed to a <strong>dynamic digital twin</strong> for sustainable smart-campus management with Chiang Mai University (Technologies, 2025), and earlier developed visual-SLAM indoor localization for emergency response (Automation in Construction, 2022).</p>
+    <div class="modal-figure"><img src="images/ai-loadforecast.jpg" alt="Day-ahead cooling load prediction with epistemic and aleatoric uncertainty bands"/></div>
+    <p class="modal-caption">Day-ahead cooling load prediction for a commercial building with epistemic, aleatoric, and total uncertainty bands from an ANN with Monte Carlo dropout. (Shih, Chang &amp; Chan, Energy Reports, 2026)</p>
+    <div class="modal-figure" style="margin-top:14px"><img src="images/ai-unet-rust.jpg" alt="U-Net with ResNet-34 backbone for rust segmentation"/></div>
+    <p class="modal-caption">U-Net architecture with a ResNet-34 backbone used for pixel-level rust segmentation on steel surfaces. (Huang, Shih, Chan, Chen &amp; Chang, Journal of Asian Architecture and Building Engineering, 2026)</p>
+    <div class="modal-pubs">
+      <h4>Key Publications</h4>
+      <div class="modal-pub-item"><div class="pt">Quantifying uncertainties in cooling load predictions by using dropout as a Bayesian approximation</div><div class="pj">Energy Reports, 16, 109953 (2026)</div></div>
+      <div class="modal-pub-item"><div class="pt">Optimizing deep learning models for fast and effective rust identification</div><div class="pj">Journal of Asian Architecture and Building Engineering, 1–15 (2026)</div></div>
+      <div class="modal-pub-item"><div class="pt">Evaluation of dynamic window views using video semantic segmentation and frame differencing</div><div class="pj">Journal of the Chinese Institute of Civil and Hydraulic Engineering, 38(4), 373–386 (2026)</div></div>
+      <div class="modal-pub-item"><div class="pt">A Dynamic Digital Twin Framework for Sustainable Facility Management in a Smart Campus</div><div class="pj">Technologies, 13(10), 439 (2025)</div></div>
+      <div class="modal-pub-item"><div class="pt">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</div><div class="pj">Building and Environment, 267A, 112303 (2025)</div></div>
+      <div class="modal-pub-item"><div class="pt">Real-time indoor localization with visual SLAM for in-building emergency response</div><div class="pj">Automation in Construction, 140, 104319 (2022)</div></div>
     </div>
   </div>
 </div>
