@@ -71,6 +71,13 @@
     .pub-item .pdoi a:hover { color: var(--blue); }
     .pub-item .tags { display: flex; gap: 5px; margin-top: 7px; flex-wrap: wrap; }
     .pub-tag { font-size: 0.67rem; font-weight: 600; padding: 2px 8px; border: 1px solid var(--border); color: var(--muted); letter-spacing: 0.03em; }
+    .t-views{color:#4338ca;background:#eef2ff;border-color:#c7d2fe}
+    .t-daylight{color:#a16207;background:#fefce8;border-color:#fde68a}
+    .t-energy{color:#c2410c;background:#fff7ed;border-color:#fed7aa}
+    .t-iaq{color:#0f766e;background:#f0fdfa;border-color:#99f6e4}
+    .t-microclimate{color:#15803d;background:#f0fdf4;border-color:#bbf7d0}
+    .t-ai{color:#7e22ce;background:#faf5ff;border-color:#e9d5ff}
+    .filter-btn .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
 
     /* CONF ITEMS */
     .conf-item {
@@ -150,11 +157,12 @@
     <button class="filter-btn active" onclick="filterPubs('all', this)">All</button>
     <button class="filter-btn" onclick="filterPubs('journal', this)">Journal Articles</button>
     <button class="filter-btn" onclick="filterPubs('conference', this)">Conference Papers</button>
-    <button class="filter-btn" onclick="filterPubs('views', this)">Window Views</button>
-    <button class="filter-btn" onclick="filterPubs('daylight', this)">Daylighting</button>
-    <button class="filter-btn" onclick="filterPubs('energy', this)">Building Thermal</button>
-    <button class="filter-btn" onclick="filterPubs('iaq', this)">IAQ</button>
-    <button class="filter-btn" onclick="filterPubs('microclimate', this)">Urban Microclimate</button>
+    <button class="filter-btn" onclick="filterPubs('views', this)"><span class="dot" style="background:#4338ca"></span>Window Views</button>
+    <button class="filter-btn" onclick="filterPubs('daylight', this)"><span class="dot" style="background:#a16207"></span>Daylighting</button>
+    <button class="filter-btn" onclick="filterPubs('energy', this)"><span class="dot" style="background:#c2410c"></span>Building Thermal</button>
+    <button class="filter-btn" onclick="filterPubs('iaq', this)"><span class="dot" style="background:#0f766e"></span>Indoor Air Quality</button>
+    <button class="filter-btn" onclick="filterPubs('microclimate', this)"><span class="dot" style="background:#15803d"></span>Urban Microclimate</button>
+    <button class="filter-btn" onclick="filterPubs('ai', this)"><span class="dot" style="background:#7e22ce"></span>AI &amp; Digital Twins</button>
     <button class="filter-btn" onclick="filterPubs('other', this)">Other</button>
   </div>
 </div>
@@ -164,20 +172,20 @@
 
     <div class="pub-section-title">Journal Articles — 2025–2026</div>
 
-    <div class="pub-item" data-tags="journal energy">
+    <div class="pub-item" data-tags="journal energy ai">
       <div class="pt">Quantifying uncertainties in cooling load predictions by using dropout as a Bayesian approximation</div>
       <div class="pa">Kuan-Chun Shih, Yih-Shiuan Chang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2026)</div>
       <div class="pj">Energy Reports, 16, 109953</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.egyr.2026.109953" target="_blank">https://doi.org/10.1016/j.egyr.2026.109953</a></div>
-      <div class="tags"><span class="pub-tag">Energy &amp; Thermal</span></div>
+      <div class="tags"><span class="pub-tag t-energy">Building Thermal</span><span class="pub-tag t-ai">AI &amp; Digital Twins</span></div>
     </div>
 
-    <div class="pub-item" data-tags="journal energy">
+    <div class="pub-item" data-tags="journal microclimate energy">
       <div class="pt">Density-dependent effects of urban morphology on solar energy generation potential at the block scale: A case study of Taipei</div>
       <div class="pa">Non Phichetkunbodee, Damrongsak Rinchumphu, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2026)</div>
       <div class="pj">Sustainable Cities and Society, 153, 108149</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.scs.2026.108149" target="_blank">https://doi.org/10.1016/j.scs.2026.108149</a></div>
-      <div class="tags"><span class="pub-tag">Energy &amp; Thermal</span></div>
+      <div class="tags"><span class="pub-tag t-microclimate">Urban Microclimate</span><span class="pub-tag t-energy">Building Thermal</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal other">
@@ -187,12 +195,12 @@
       <div class="tags"></div>
     </div>
 
-    <div class="pub-item" data-tags="journal views">
+    <div class="pub-item" data-tags="journal views ai">
       <div class="pt">Evaluation of dynamic window views using video semantic segmentation and frame differencing</div>
       <div class="pa">Simeon Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2026)</div>
       <div class="pj">Journal of the Chinese Institute of Civil and Hydraulic Engineering, 38(4), 373–386</div>
       <div class="pdoi"><a href="https://doi.org/10.6652/JoCICHE.202606_38(4).0008" target="_blank">https://doi.org/10.6652/JoCICHE.202606_38(4).0008</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span><span class="pub-tag t-ai">AI &amp; Digital Twins</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal other">
@@ -208,15 +216,15 @@
       <div class="pa">Simeon Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2026)</div>
       <div class="pj">Building and Environment, 297, 114578</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2026.114578" target="_blank">https://doi.org/10.1016/j.buildenv.2026.114578</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span></div>
     </div>
 
-    <div class="pub-item" data-tags="journal other">
+    <div class="pub-item" data-tags="journal ai">
       <div class="pt">Optimizing deep learning models for fast and effective rust identification</div>
       <div class="pa">I-Feng Huang, Kuan-Chun Shih, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup>, Po-Han Chen, Luh-Maan Chang (2026)</div>
       <div class="pj">Journal of Asian Architecture and Building Engineering, 1–15</div>
       <div class="pdoi"><a href="https://doi.org/10.1080/13467581.2026.2613492" target="_blank">https://doi.org/10.1080/13467581.2026.2613492</a></div>
-      <div class="tags"></div>
+      <div class="tags"><span class="pub-tag t-ai">AI &amp; Digital Twins</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -224,15 +232,15 @@
       <div class="pa">Cong Thanh Do, Nguyen Thi Thuy Dung, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2025)</div>
       <div class="pj">Scientific Reports, 15, 39507</div>
       <div class="pdoi"><a href="https://doi.org/10.1038/s41598-025-23389-x" target="_blank">https://doi.org/10.1038/s41598-025-23389-x</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
-    <div class="pub-item" data-tags="journal other">
+    <div class="pub-item" data-tags="journal ai">
       <div class="pt">A Dynamic Digital Twin Framework for Sustainable Facility Management in a Smart Campus</div>
       <div class="pa">Sattaya Manokeaw, Pattaraporn Khuwuthyakorn, <strong>Ying-Chieh Chan</strong>, Naruephorn Tengtrairat, Manissaward Jintapitak, Orawit Thinnukool, Chinnapat Buachart, Thepparit Sinthamrongruk, Thidarat Kridakorn Na Ayutthaya, Natee Suriyanon, Somjintana Kanangkaew, Damrongsak Rinchumphu (2025)</div>
       <div class="pj">Technologies, 13, 439</div>
       <div class="pdoi"><a href="https://doi.org/10.3390/technologies13100439" target="_blank">https://doi.org/10.3390/technologies13100439</a></div>
-      <div class="tags"><span class="pub-tag blue">Smart Buildings</span><span class="pub-tag green">Sustainability</span></div>
+      <div class="tags"><span class="pub-tag t-ai">AI &amp; Digital Twins</span><span class="pub-tag">Smart Buildings</span><span class="pub-tag">Sustainability</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal iaq">
@@ -240,7 +248,7 @@
       <div class="pa">Damrongsak Rinchumphu, Chinnapat Buachart, Warut Timprae, Sattaya Manokeaw, Pattaraporn Khuwuthyakorn, <strong>Ying-Chieh Chan</strong>, Worawut Kongwee (2025)</div>
       <div class="pj">Journal of Architectural/Planning Research and Studies, 23(1), 275597</div>
       <div class="pdoi"><a href="https://doi.org/10.56261/jars.v23.275597" target="_blank">https://doi.org/10.56261/jars.v23.275597</a></div>
-      <div class="tags"><span class="pub-tag">IAQ</span></div>
+      <div class="tags"><span class="pub-tag t-iaq">Indoor Air Quality</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal other">
@@ -248,7 +256,7 @@
       <div class="pa">Simeon Ingabo, Christian K. Bambang, Non Phichetkunbodee, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2025)</div>
       <div class="pj">Journal of Science and Technology in Civil Engineering (JSTCE–HUCE), 19(3), 1–12</div>
       <div class="pdoi"><a href="https://doi.org/10.31814/stce.huce2025-19(3)-01" target="_blank">https://doi.org/10.31814/stce.huce2025-19(3)-01</a></div>
-      <div class="tags"><span class="pub-tag green">Sustainability</span></div>
+      <div class="tags"><span class="pub-tag">Sustainability</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal energy">
@@ -256,7 +264,7 @@
       <div class="pa">Cong Thanh Do, Simeon Ingabo, Non Phichetkunbodee, Kuan-Chun Shih, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2025)</div>
       <div class="pj">Journal of Building Engineering, 111, 113366</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.jobe.2025.113366" target="_blank">https://doi.org/10.1016/j.jobe.2025.113366</a></div>
-      <div class="tags"><span class="pub-tag">Energy &amp; Thermal</span></div>
+      <div class="tags"><span class="pub-tag t-energy">Building Thermal</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal iaq">
@@ -264,15 +272,15 @@
       <div class="pa">Shou-Wang Chen, Chao-Yen Chang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2025)</div>
       <div class="pj">Journal of Building Engineering, 100, 111721</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.jobe.2024.111721" target="_blank">https://doi.org/10.1016/j.jobe.2024.111721</a></div>
-      <div class="tags"><span class="pub-tag">IAQ</span></div>
+      <div class="tags"><span class="pub-tag t-iaq">Indoor Air Quality</span></div>
     </div>
 
-    <div class="pub-item" data-tags="journal views">
+    <div class="pub-item" data-tags="journal views ai">
       <div class="pt">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</div>
       <div class="pa">Simeon Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2025)</div>
       <div class="pj">Building and Environment, 267A, 112303</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2024.112303" target="_blank">https://doi.org/10.1016/j.buildenv.2024.112303</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span><span class="pub-tag t-ai">AI &amp; Digital Twins</span></div>
     </div>
 
     <div class="pub-section-title" style="margin-top:32px;">Journal Articles — 2023–2024</div>
@@ -282,7 +290,7 @@
       <div class="pa">Anh-Vu Le, Oi-Man Hip, Shun-Yu Yang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2024)</div>
       <div class="pj">Urban Climate, 58, 102184</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.uclim.2024.102184" target="_blank">https://doi.org/10.1016/j.uclim.2024.102184</a></div>
-      <div class="tags"><span class="pub-tag purple">Urban Microclimate</span></div>
+      <div class="tags"><span class="pub-tag t-microclimate">Urban Microclimate</span><span class="pub-tag t-energy">Building Thermal</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal views">
@@ -290,7 +298,7 @@
       <div class="pa">Simeon Ingabo, Gan-Quan Sheng, Lin-Na Chiang, Wei-Che Yen, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2024)</div>
       <div class="pj">LEUKOS, 20(4), 411–434</div>
       <div class="pdoi"><a href="https://doi.org/10.1080/15502724.2024.2358791" target="_blank">https://doi.org/10.1080/15502724.2024.2358791</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal views">
@@ -298,7 +306,7 @@
       <div class="pa">Gan-Quan Sheng, Simeon Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2024)</div>
       <div class="pj">Building and Environment, 259, 111657</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2024.111657" target="_blank">https://doi.org/10.1016/j.buildenv.2024.111657</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal iaq">
@@ -306,7 +314,7 @@
       <div class="pa">Yi-An Lin, <strong>Ying-Chieh Chan</strong>, Wan-Chen Lee (2024)</div>
       <div class="pj">Indoor Air, 2024, 8834373</div>
       <div class="pdoi"><a href="https://doi.org/10.1155/2024/8834373" target="_blank">https://doi.org/10.1155/2024/8834373</a></div>
-      <div class="tags"><span class="pub-tag">IAQ</span></div>
+      <div class="tags"><span class="pub-tag t-iaq">Indoor Air Quality</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal energy daylight">
@@ -314,7 +322,7 @@
       <div class="pa">Nguyen Thi Khanh Phuong, <strong>Ying-Chieh Chan</strong>, Cong Thanh Do, Nguyen Anh Tuan, Damrongsak Rinchumphu (2024)</div>
       <div class="pj">Journal of Building Engineering, 84, 108616</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.jobe.2024.108616" target="_blank">https://doi.org/10.1016/j.jobe.2024.108616</a></div>
-      <div class="tags"><span class="pub-tag">Energy &amp; Thermal</span><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-energy">Building Thermal</span><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal microclimate">
@@ -322,7 +330,7 @@
       <div class="pa">Kongkoon Tochaiwat, Damrongsak Rinchumphu, Chawanat Sundaranaga, Nakarin Pomsurin, Chatchawan Chaichana, Pattaraporn Khuwuthyakorn, Non Phichetkunbodee, <strong>Ying-Chieh Chan</strong> (2023)</div>
       <div class="pj">Energy Reports, 9, 184–193</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.egyr.2023.05.258" target="_blank">https://doi.org/10.1016/j.egyr.2023.05.258</a></div>
-      <div class="tags"><span class="pub-tag purple">Urban Microclimate</span><span class="pub-tag green">Sustainability</span></div>
+      <div class="tags"><span class="pub-tag t-microclimate">Urban Microclimate</span><span class="pub-tag">Sustainability</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -330,7 +338,7 @@
       <div class="pa">Cong Thanh Do, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup>, Nguyen Thi Khanh Phuong (2023)</div>
       <div class="pj">Building and Environment, 230, 109984</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2023.109984" target="_blank">https://doi.org/10.1016/j.buildenv.2023.109984</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-section-title" style="margin-top:32px;">Journal Articles — 2020–2022</div>
@@ -340,15 +348,15 @@
       <div class="pa">Tsung-Yung Lin, Anh-Vu Le, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2022)</div>
       <div class="pj">Building and Environment, 213, 108886</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2022.108886" target="_blank">https://doi.org/10.1016/j.buildenv.2022.108886</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span></div>
     </div>
 
-    <div class="pub-item" data-tags="journal other">
+    <div class="pub-item" data-tags="journal ai">
       <div class="pt">Real-time indoor localization with visual SLAM for in-building emergency response</div>
       <div class="pa">Po-Yen Tseng, Jacob J. Lin, <strong>Ying-Chieh Chan</strong>, Albert Y. Chen (2022)</div>
       <div class="pj">Automation in Construction, 140, 104319</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.autcon.2022.104319" target="_blank">https://doi.org/10.1016/j.autcon.2022.104319</a></div>
-      <div class="tags"></div>
+      <div class="tags"><span class="pub-tag t-ai">AI &amp; Digital Twins</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -356,7 +364,7 @@
       <div class="pa">Cong Thanh Do, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2021)</div>
       <div class="pj">Building and Environment, 191, 107596</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2021.107596" target="_blank">https://doi.org/10.1016/j.buildenv.2021.107596</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal energy">
@@ -364,7 +372,7 @@
       <div class="pa">Cong Thanh Do, Hui Shen, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup>, Xiaoyu Liu (2021)</div>
       <div class="pj">Journal of Architectural Engineering, 27(1)</div>
       <div class="pdoi"><a href="https://doi.org/10.1061/(ASCE)AE.1943-5568.0000449" target="_blank">https://doi.org/10.1061/(ASCE)AE.1943-5568.0000449</a></div>
-      <div class="tags"><span class="pub-tag">Energy &amp; Thermal</span></div>
+      <div class="tags"><span class="pub-tag t-energy">Building Thermal</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -372,7 +380,7 @@
       <div class="pa">Cong Thanh Do, <strong>Ying-Chieh Chan</strong><sup style="color:var(--amber);font-weight:700;">*</sup> (2020)</div>
       <div class="pj">Solar Energy, 212, 241–257</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.solener.2020.11.003" target="_blank">https://doi.org/10.1016/j.solener.2020.11.003</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-section-title" style="margin-top:32px;">Journal Articles — Purdue Era (2012–2016)</div>
@@ -382,7 +390,7 @@
       <div class="pa">Athanasios Tzempelikos, <strong>Ying-Chieh Chan</strong> (2016)</div>
       <div class="pj">Energy and Buildings, 126, 397–401</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.enbuild.2016.05.038" target="_blank">https://doi.org/10.1016/j.enbuild.2016.05.038</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal views daylight">
@@ -390,7 +398,7 @@
       <div class="pa">Iason Konstantzos, <strong>Ying-Chieh Chan</strong>, Julia C. Seibold, Athanasios Tzempelikos, Robert W. Proctor, J. Brent Protzman (2015)</div>
       <div class="pj">Building and Environment, 90, 206–214</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2015.04.005" target="_blank">https://doi.org/10.1016/j.buildenv.2015.04.005</a></div>
-      <div class="tags"><span class="pub-tag">Window Views</span><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-views">Window Views</span><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -398,7 +406,7 @@
       <div class="pa">Iason Konstantzos, Athanasios Tzempelikos, <strong>Ying-Chieh Chan</strong> (2015)</div>
       <div class="pj">Building and Environment, 87, 244–254</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.buildenv.2015.02.007" target="_blank">https://doi.org/10.1016/j.buildenv.2015.02.007</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -406,7 +414,7 @@
       <div class="pa"><strong>Ying-Chieh Chan</strong>, Athanasios Tzempelikos, Iason Konstantzos (2015)</div>
       <div class="pj">Energy and Buildings, 92, 81–94</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.enbuild.2015.01.057" target="_blank">https://doi.org/10.1016/j.enbuild.2015.01.057</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -414,14 +422,14 @@
       <div class="pa"><strong>Ying-Chieh Chan</strong>, Athanasios Tzempelikos (2013)</div>
       <div class="pj">Solar Energy, 98, 241–254</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.solener.2013.10.005" target="_blank">https://doi.org/10.1016/j.solener.2013.10.005</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal energy">
       <div class="pt">Analysis and Comparison of Absorbed Solar Gain Distribution Models in Perimeter Building Zones</div>
       <div class="pa"><strong>Ying-Chieh Chan</strong>, Athanasios Tzempelikos (2013)</div>
       <div class="pj">ASHRAE Transactions, 119(2), 1–17</div>
-      <div class="tags"><span class="pub-tag">Energy &amp; Thermal</span></div>
+      <div class="tags"><span class="pub-tag t-energy">Building Thermal</span></div>
     </div>
 
     <div class="pub-item" data-tags="journal daylight">
@@ -429,7 +437,7 @@
       <div class="pa"><strong>Ying-Chieh Chan</strong>, Athanasios Tzempelikos (2012)</div>
       <div class="pj">Solar Energy, 86(11), 3109–3124</div>
       <div class="pdoi"><a href="https://doi.org/10.1016/j.solener.2012.07.021" target="_blank">https://doi.org/10.1016/j.solener.2012.07.021</a></div>
-      <div class="tags"><span class="pub-tag">Daylighting</span></div>
+      <div class="tags"><span class="pub-tag t-daylight">Daylighting</span></div>
     </div>
 
     <div class="pub-section-title" style="margin-top:32px;">Journal Articles — Undergraduate Era (2008–2011)</div>
@@ -884,7 +892,7 @@
     allSections.forEach(s => s.style.display = '');
     allItems.forEach(el => {
       const tags = el.dataset.tags || '';
-      el.style.display = tags.includes(cat) ? '' : 'none';
+      el.style.display = tags.split(' ').includes(cat) ? '' : 'none';
     });
 
     allTitles.forEach(title => {

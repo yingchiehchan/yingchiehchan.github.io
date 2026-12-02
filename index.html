@@ -45,6 +45,13 @@
     .hero-title{font-size:0.875rem;color:var(--gray);margin-bottom:18px}
     .hero-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
     .htag{font-size:0.71rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;padding:3px 10px;border:1px solid var(--border);color:var(--muted);border-radius:2px}
+    .t-views{color:#4338ca;background:#eef2ff;border-color:#c7d2fe}
+    .t-daylight{color:#a16207;background:#fefce8;border-color:#fde68a}
+    .t-energy{color:#c2410c;background:#fff7ed;border-color:#fed7aa}
+    .t-iaq{color:#0f766e;background:#f0fdfa;border-color:#99f6e4}
+    .t-microclimate{color:#15803d;background:#f0fdf4;border-color:#bbf7d0}
+    .t-ai{color:#7e22ce;background:#faf5ff;border-color:#e9d5ff}
+    .pub-topic.t-views,.pub-topic.t-daylight,.pub-topic.t-energy,.pub-topic.t-iaq,.pub-topic.t-microclimate,.pub-topic.t-ai{background:none;border:none}
     .hero-meta{display:flex;flex-direction:column;gap:5px}
     .hero-meta a{font-size:0.83rem;color:var(--gray);text-decoration:none;transition:color .2s}
     .hero-meta a:hover{color:var(--blue)}
@@ -209,11 +216,12 @@
       <h1 class="hero-name">Ying-Chieh Chan</h1>
       <p class="hero-title">Department of Civil Engineering, National Taiwan University<br/>Room 705, Civil Engineering Research Building</p>
       <div class="hero-tags">
-        <span class="htag">Daylighting</span>
-        <span class="htag">Window Views</span>
-        <span class="htag">Building Energy</span>
-        <span class="htag">Thermal Comfort</span>
-        <span class="htag">Indoor Air Quality</span>
+        <span class="htag t-views">Window Views</span>
+        <span class="htag t-daylight">Daylighting</span>
+        <span class="htag t-energy">Building Thermal</span>
+        <span class="htag t-iaq">Indoor Air Quality</span>
+        <span class="htag t-microclimate">Urban Microclimate</span>
+        <span class="htag t-ai">AI &amp; Digital Twins</span>
       </div>
       <div class="hero-meta">
         <a href="mailto:ychan@ntu.edu.tw">ychan@ntu.edu.tw</a>
@@ -243,42 +251,42 @@
     <div class="research-grid">
 
       <div class="rcard" onclick="openModal('modal-views')">
-        <div class="rcard-num">01</div>
+        <div class="rcard-num t-views" style="background:none;border:none">01</div>
         <h3>Window Views &amp; Visual Comfort</h3>
         <p>Turning view quality into a measurable criterion — view-content metrics, VR experiments on dynamic views, and a ray-casting workflow that captures what each occupant actually sees.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-daylight')">
-        <div class="rcard-num">02</div>
+        <div class="rcard-num t-daylight" style="background:none;border:none">02</div>
         <h3>Daylighting &amp; Shading Control</h3>
         <p>From automated blinds and roller shades to photosensor placement and early-design guidelines for window layouts that balance daylight, glare, and energy.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-energy')">
-        <div class="rcard-num">03</div>
+        <div class="rcard-num t-energy" style="background:none;border:none">03</div>
         <h3>Building Thermal Performance</h3>
         <p>Load prediction under uncertainty — weather-forecast errors, Bayesian deep learning for cooling loads, and OTTV workflows for shaded façades.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-iaq')">
-        <div class="rcard-num">04</div>
+        <div class="rcard-num t-iaq" style="background:none;border:none">04</div>
         <h3>Indoor Air Quality</h3>
         <p>How kitchen hoods, window position, and ventilation openings shape pollutant exposure after cooking, using validated CFD and field measurement.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-smart')">
-        <div class="rcard-num">05</div>
+        <div class="rcard-num t-microclimate" style="background:none;border:none">05</div>
         <h3>Urban Microclimate &amp; Urban Form</h3>
         <p>How materials, trees, and block-scale urban form shape outdoor thermal comfort, solar energy potential, and walkable streets in dense, hot-humid cities.</p>
         <span class="rcard-more">Read more</span>
       </div>
 
       <div class="rcard" onclick="openModal('modal-ai')">
-        <div class="rcard-num">06</div>
+        <div class="rcard-num t-ai" style="background:none;border:none">06</div>
         <h3>AI &amp; Digital Twins for Buildings</h3>
         <p>Deep learning and computer vision for load forecasting with quantified uncertainty, window-view analysis, defect detection, and digital twins for smart campus operation.</p>
         <span class="rcard-more">Read more</span>
@@ -335,23 +343,23 @@
     <div class="pub-yr-bar">Highlights by Research Area</div>
 
     <div class="pub-item">
-      <div><div class="pub-topic">Window Views</div><div class="pub-title"><a href="https://doi.org/10.1016/j.buildenv.2024.112303" target="_blank" rel="noopener">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</a></div><div class="pub-authors">Simeon N. Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">In a VR study with 50 participants and 50 recorded urban views, movement felt right when 2–8% of the view changed per frame; restaurants and offices tolerate more movement than living rooms.</div></div>
+      <div><div class="pub-topic t-views">Window Views</div><div class="pub-title"><a href="https://doi.org/10.1016/j.buildenv.2024.112303" target="_blank" rel="noopener">Contextual evaluation of the impact of dynamic urban window view content on view satisfaction</a></div><div class="pub-authors">Simeon N. Ingabo, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">In a VR study with 50 participants and 50 recorded urban views, movement felt right when 2–8% of the view changed per frame; restaurants and offices tolerate more movement than living rooms.</div></div>
       <div class="pub-right"><div class="pub-journal">Building and Environment</div><div class="pub-year">267A, 112303</div></div>
     </div>
     <div class="pub-item">
-      <div><div class="pub-topic">Daylighting</div><div class="pub-title"><a href="https://doi.org/10.1038/s41598-025-23389-x" target="_blank" rel="noopener">Daylighting assessment of window layouts and architectural elements in early design stages</a></div><div class="pub-authors">Cong Thanh Do, Nguyen Thi Thuy Dung, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Across 1,872 simulated cases, window-to-wall ratio and glazing transmittance shifted spatial daylight autonomy from 40% to 100%, giving early-design guidance on window layout.</div></div>
+      <div><div class="pub-topic t-daylight">Daylighting</div><div class="pub-title"><a href="https://doi.org/10.1038/s41598-025-23389-x" target="_blank" rel="noopener">Daylighting assessment of window layouts and architectural elements in early design stages</a></div><div class="pub-authors">Cong Thanh Do, Nguyen Thi Thuy Dung, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Across 1,872 simulated cases, window-to-wall ratio and glazing transmittance shifted spatial daylight autonomy from 40% to 100%, giving early-design guidance on window layout.</div></div>
       <div class="pub-right"><div class="pub-journal">Scientific Reports</div><div class="pub-year">15, 39507</div></div>
     </div>
     <div class="pub-item">
-      <div><div class="pub-topic">Building Thermal Performance</div><div class="pub-title"><a href="https://doi.org/10.1016/j.jobe.2025.113366" target="_blank" rel="noopener">Impact of weather forecasting uncertainty on building thermal load predictions</a></div><div class="pub-authors">Cong Thanh Do, Simeon N. Ingabo, Non Phichetkunbodee, Kuan-Chun Shih, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Solar irradiation and temperature forecast errors dominate load-prediction error; solar errors alone can overestimate daily cooling demand by up to 31%, an effect largely damped by shading.</div></div>
+      <div><div class="pub-topic t-energy">Building Thermal Performance</div><div class="pub-title"><a href="https://doi.org/10.1016/j.jobe.2025.113366" target="_blank" rel="noopener">Impact of weather forecasting uncertainty on building thermal load predictions</a></div><div class="pub-authors">Cong Thanh Do, Simeon N. Ingabo, Non Phichetkunbodee, Kuan-Chun Shih, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Solar irradiation and temperature forecast errors dominate load-prediction error; solar errors alone can overestimate daily cooling demand by up to 31%, an effect largely damped by shading.</div></div>
       <div class="pub-right"><div class="pub-journal">J. Building Engineering</div><div class="pub-year">111, 113366</div></div>
     </div>
     <div class="pub-item">
-      <div><div class="pub-topic">Indoor Air Quality</div><div class="pub-title"><a href="https://doi.org/10.1016/j.jobe.2024.111721" target="_blank" rel="noopener">Assessing the impact of kitchen hoods and ventilation openings on indoor air quality post-cooking</a></div><div class="pub-authors">Shou-Wang Chen, Chao-Yen Chang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Opening both front and back doors removes over 95% of residual cooking pollutants within 10 minutes, while keeping the hood running after cooking does not necessarily help.</div></div>
+      <div><div class="pub-topic t-iaq">Indoor Air Quality</div><div class="pub-title"><a href="https://doi.org/10.1016/j.jobe.2024.111721" target="_blank" rel="noopener">Assessing the impact of kitchen hoods and ventilation openings on indoor air quality post-cooking</a></div><div class="pub-authors">Shou-Wang Chen, Chao-Yen Chang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2025)</div><div class="pub-finding">Opening both front and back doors removes over 95% of residual cooking pollutants within 10 minutes, while keeping the hood running after cooking does not necessarily help.</div></div>
       <div class="pub-right"><div class="pub-journal">J. Building Engineering</div><div class="pub-year">100, 111721</div></div>
     </div>
     <div class="pub-item">
-      <div><div class="pub-topic">Urban Microclimate</div><div class="pub-title"><a href="https://doi.org/10.1016/j.uclim.2024.102184" target="_blank" rel="noopener">Sensitivity analysis of building material, ground material, and tree parameters in microclimate simulations</a></div><div class="pub-authors">Anh-Vu Le, Oi-Man Hip, Shun-Yu Yang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2024)</div><div class="pub-finding">Validated against field data in Taipei, soil moisture most affects simulated air temperature, while wall reflectivity and ground albedo dominate mean radiant temperature.</div></div>
+      <div><div class="pub-topic t-microclimate">Urban Microclimate</div><div class="pub-title"><a href="https://doi.org/10.1016/j.uclim.2024.102184" target="_blank" rel="noopener">Sensitivity analysis of building material, ground material, and tree parameters in microclimate simulations</a></div><div class="pub-authors">Anh-Vu Le, Oi-Man Hip, Shun-Yu Yang, <strong>Ying-Chieh Chan</strong><sup style="color:var(--blue);font-weight:700">*</sup> (2024)</div><div class="pub-finding">Validated against field data in Taipei, soil moisture most affects simulated air temperature, while wall reflectivity and ground albedo dominate mean radiant temperature.</div></div>
       <div class="pub-right"><div class="pub-journal">Urban Climate</div><div class="pub-year">58, 102184</div></div>
     </div>
 
