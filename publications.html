@@ -8,9 +8,9 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --navy: #0f2744; --blue: #1a56c4; --blue-dim: #e8eef9;
-      --white: #ffffff; --gray: #4b5563; --gray-light: #f8f9fb;
-      --border: #e2e6ec; --dark: #0d1b2e; --muted: #8492a6;
+      --navy: #A9502F; --blue: #9C4426; --blue-dim: #f8ece6;
+      --white: #ffffff; --gray: #4d4440; --gray-light: #fbf7f3;
+      --border: #eee2da; --dark: #2b201b; --muted: #8a7d75;
       --amber: #92400e; --amber-bg: #fef3c7;
     }
     html { scroll-behavior: smooth; font-size: 18px; }
@@ -58,7 +58,7 @@
       border: 1px solid var(--border); background: var(--white);
       transition: border-color .15s;
     }
-    .pub-item:hover { border-color: #b8c5d6; }
+    .pub-item:hover { border-color: #dcc3b6; }
     .pub-item .pt { font-size: 0.875rem; font-weight: 500; color: var(--dark); margin-bottom: 4px; line-height: 1.5; }
     .pub-item .pa { font-size: 0.78rem; color: var(--muted); }
     .pub-item .pa strong { color: var(--dark); font-weight: 600; }
@@ -71,12 +71,12 @@
     .pub-item .pdoi a:hover { color: var(--blue); }
     .pub-item .tags { display: flex; gap: 5px; margin-top: 7px; flex-wrap: wrap; }
     .pub-tag { font-size: 0.67rem; font-weight: 600; padding: 2px 8px; border: 1px solid var(--border); color: var(--muted); letter-spacing: 0.03em; }
-    .t-views{color:#4338ca;background:#eef2ff;border-color:#c7d2fe}
-    .t-daylight{color:#a16207;background:#fefce8;border-color:#fde68a}
-    .t-energy{color:#c2410c;background:#fff7ed;border-color:#fed7aa}
-    .t-iaq{color:#0f766e;background:#f0fdfa;border-color:#99f6e4}
-    .t-microclimate{color:#15803d;background:#f0fdf4;border-color:#bbf7d0}
-    .t-ai{color:#7e22ce;background:#faf5ff;border-color:#e9d5ff}
+    .t-views{color:#1d5c8a;background:#e9f1f8;border-color:#bcd3e6}
+    .t-daylight{color:#9a6400;background:#fff4da;border-color:#f6d27a}
+    .t-energy{color:#a3245f;background:#fbeaf1;border-color:#ecbcd1}
+    .t-iaq{color:#0f766e;background:#eaf7f5;border-color:#a9dcd5}
+    .t-microclimate{color:#3f7d20;background:#eef6e8;border-color:#c3e0b0}
+    .t-ai{color:#475569;background:#f1f5f9;border-color:#cbd5e1}
     .filter-btn .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
 
     /* CONF ITEMS */
@@ -93,7 +93,7 @@
       display: inline-block; letter-spacing: 0.04em; vertical-align: middle; white-space: nowrap;
     }
 
-    footer { background: #070e1a; text-align: center; padding: 16px; font-size: 0.75rem; color: rgba(255,255,255,0.2); }
+    footer { background: #1f1612; text-align: center; padding: 16px; font-size: 0.75rem; color: rgba(255,255,255,0.2); }
     .nav-links { display: flex; gap: 14px; }
     .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
     .hamburger span { display: block; width: 20px; height: 2px; background: #fff; margin: 4px 0; }
@@ -118,14 +118,14 @@
 <nav>
   <a class="brand" href="index.html">Ying-Chieh Chan</a>
   <ul class="nav-links" style="list-style:none;">
-    <li><a href="index.html#research" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Research</a></li>
-    <li><a href="index.html#education" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Education</a></li>
-    <li><a href="index.html#teaching" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Teaching</a></li>
+    <li><a href="index.html#research" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Research</a></li>
+    <li><a href="index.html#education" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Education</a></li>
+    <li><a href="index.html#teaching" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Teaching</a></li>
     <li><a href="publications.html" style="color:#fff;text-decoration:none;font-size:0.77rem;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;">Publications</a></li>
-    <li><a href="index.html#awards" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Awards</a></li>
-    <li><a href="group.html" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Group</a></li>
-    <li><a href="services.html" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Service</a></li>
-    <li><a href="index.html#contact" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Contact</a></li>
+    <li><a href="index.html#awards" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Awards</a></li>
+    <li><a href="group.html" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Group</a></li>
+    <li><a href="services.html" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Service</a></li>
+    <li><a href="index.html#contact" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Contact</a></li>
   </ul>
   <button class="hamburger" onclick="document.getElementById('mobMenu').classList.toggle('open')" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -157,12 +157,12 @@
     <button class="filter-btn active" onclick="filterPubs('all', this)">All</button>
     <button class="filter-btn" onclick="filterPubs('journal', this)">Journal Articles</button>
     <button class="filter-btn" onclick="filterPubs('conference', this)">Conference Papers</button>
-    <button class="filter-btn" onclick="filterPubs('views', this)"><span class="dot" style="background:#4338ca"></span>Window Views</button>
-    <button class="filter-btn" onclick="filterPubs('daylight', this)"><span class="dot" style="background:#a16207"></span>Daylighting</button>
-    <button class="filter-btn" onclick="filterPubs('energy', this)"><span class="dot" style="background:#c2410c"></span>Building Thermal</button>
+    <button class="filter-btn" onclick="filterPubs('views', this)"><span class="dot" style="background:#1d5c8a"></span>Window Views</button>
+    <button class="filter-btn" onclick="filterPubs('daylight', this)"><span class="dot" style="background:#9a6400"></span>Daylighting</button>
+    <button class="filter-btn" onclick="filterPubs('energy', this)"><span class="dot" style="background:#a3245f"></span>Building Thermal</button>
     <button class="filter-btn" onclick="filterPubs('iaq', this)"><span class="dot" style="background:#0f766e"></span>Indoor Air Quality</button>
-    <button class="filter-btn" onclick="filterPubs('microclimate', this)"><span class="dot" style="background:#15803d"></span>Urban Microclimate</button>
-    <button class="filter-btn" onclick="filterPubs('ai', this)"><span class="dot" style="background:#7e22ce"></span>AI &amp; Digital Twins</button>
+    <button class="filter-btn" onclick="filterPubs('microclimate', this)"><span class="dot" style="background:#3f7d20"></span>Urban Microclimate</button>
+    <button class="filter-btn" onclick="filterPubs('ai', this)"><span class="dot" style="background:#475569"></span>AI &amp; Digital Twins</button>
     <button class="filter-btn" onclick="filterPubs('other', this)">Other</button>
   </div>
 </div>

@@ -8,9 +8,9 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --navy: #0f2744; --blue: #1a56c4; --blue-dim: #e8eef9;
-      --white: #ffffff; --gray: #4b5563; --gray-light: #f8f9fb;
-      --border: #e2e6ec; --dark: #0d1b2e; --muted: #8492a6;
+      --navy: #A9502F; --blue: #9C4426; --blue-dim: #f8ece6;
+      --white: #ffffff; --gray: #4d4440; --gray-light: #fbf7f3;
+      --border: #eee2da; --dark: #2b201b; --muted: #8a7d75;
     }
     html { scroll-behavior: smooth; font-size: 18px; }
     body { font-family: 'Inter', sans-serif; background: var(--white); color: var(--gray); line-height: 1.65; }
@@ -56,7 +56,7 @@
       padding: 14px 18px; display: flex; align-items: flex-start; gap: 16px;
       transition: border-color .15s;
     }
-    .member-card:hover { border-color: #b8c5d6; }
+    .member-card:hover { border-color: #dcc3b6; }
     .member-info { flex: 1; }
     .member-name { font-weight: 600; color: var(--dark); font-size: 0.9rem; }
     .member-name-sub { font-size: 0.81rem; color: var(--muted); margin-left: 6px; font-weight: 400; }
@@ -73,7 +73,7 @@
       display: grid; grid-template-columns: 180px 1fr auto; gap: 16px; align-items: start;
       transition: border-color .15s;
     }
-    .alumni-card:hover { border-color: #b8c5d6; }
+    .alumni-card:hover { border-color: #dcc3b6; }
     .alumni-name { font-weight: 600; color: var(--dark); font-size: 0.875rem; line-height: 1.4; }
     .alumni-name-cn { font-size: 0.77rem; color: var(--muted); display: block; margin-top: 1px; }
     .alumni-thesis { font-size: 0.81rem; color: var(--gray); line-height: 1.5; font-style: italic; }
@@ -84,7 +84,7 @@
     .ug-alumni-grid { display: flex; flex-wrap: wrap; gap: 6px; }
     .ug-chip { background: var(--white); border: 1px solid var(--border); padding: 5px 12px; font-size: 0.81rem; color: var(--gray); }
 
-    footer { background: #070e1a; text-align: center; padding: 16px; font-size: 0.75rem; color: rgba(255,255,255,0.2); }
+    footer { background: #1f1612; text-align: center; padding: 16px; font-size: 0.75rem; color: rgba(255,255,255,0.2); }
 
     @media (max-width: 640px) {
       .alumni-card { grid-template-columns: 1fr; gap: 6px; }
@@ -117,14 +117,14 @@
 <nav>
   <a class="brand" href="index.html">Ying-Chieh Chan</a>
   <ul class="nav-links" style="list-style:none;">
-    <li><a href="index.html#research" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Research</a></li>
-    <li><a href="index.html#education" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Education</a></li>
-    <li><a href="index.html#teaching" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Teaching</a></li>
-    <li><a href="publications.html" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Publications</a></li>
-    <li><a href="index.html#awards" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Awards</a></li>
+    <li><a href="index.html#research" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Research</a></li>
+    <li><a href="index.html#education" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Education</a></li>
+    <li><a href="index.html#teaching" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Teaching</a></li>
+    <li><a href="publications.html" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Publications</a></li>
+    <li><a href="index.html#awards" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Awards</a></li>
     <li><a href="group.html" style="color:#fff;text-decoration:none;font-size:0.77rem;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;">Group</a></li>
-    <li><a href="services.html" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Service</a></li>
-    <li><a href="index.html#contact" style="color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Contact</a></li>
+    <li><a href="services.html" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Service</a></li>
+    <li><a href="index.html#contact" style="color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.77rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Contact</a></li>
   </ul>
   <button class="hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
     <span></span><span></span><span></span>
