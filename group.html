@@ -41,13 +41,21 @@
 
     /* SECTION HEADER */
     .group-section { margin-bottom: 52px; }
-    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    @media (max-width: 960px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
-    .gallery figure { margin: 0; background: var(--white); border: 1px solid var(--border); }
+    .carousel { position: relative; }
+    .gallery { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .gallery::-webkit-scrollbar { display: none; }
+    .gallery figure { flex: 0 0 calc((100% - 28px) / 3); scroll-snap-align: start; margin: 0; background: var(--white); border: 1px solid var(--border); }
+    @media (max-width: 960px) { .gallery figure { flex-basis: calc((100% - 14px) / 2); } }
+    @media (max-width: 700px) { .gallery figure { flex-basis: 86%; } }
     .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
     .gallery figcaption { padding: 10px 14px; font-size: 0.78rem; color: var(--gray); }
     .gallery figcaption strong { color: var(--dark); font-weight: 600; }
-    @media (max-width: 700px) { .gallery { grid-template-columns: 1fr; } }
+    .car-btn { position: absolute; top: calc(50% - 30px); transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: rgba(255,255,255,0.92); color: var(--dark); font-size: 1.2rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.12); z-index: 2; }
+    .car-btn:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .car-prev { left: -14px; } .car-next { right: -14px; }
+    @media (max-width: 700px) { .car-btn { display: none; } }
+    .car-meta { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-top: 10px; font-size: 0.75rem; color: var(--muted); }
+    .car-toggle { background: none; border: 1px solid var(--border); color: var(--gray); font-size: 0.72rem; padding: 3px 10px; cursor: pointer; }
     .group-section-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
     .group-section-header::after { content: ''; display: block; width: 32px; height: 2px; background: var(--navy); margin-bottom: -11px; }
     .group-section-header h2 { font-size: 1.3rem; font-weight: 700; color: var(--dark); letter-spacing: -0.02em; }
@@ -284,7 +292,10 @@
     <div class="group-section-header">
       <h2>Lab Life</h2>
     </div>
-    <div class="gallery">
+    <div class="carousel" id="lab-carousel">
+    <button class="car-btn car-prev" type="button" aria-label="Previous photos">&#8249;</button>
+    <button class="car-btn car-next" type="button" aria-label="Next photos">&#8250;</button>
+    <div class="gallery" tabindex="0" aria-label="Lab Life photos">
       <figure>
         <img src="images/gallery/2026-asim-singapore.jpg" alt="Lab members at ASim 2026 in Singapore" loading="lazy"/>
         <figcaption><strong>ASim 2026</strong> · Singapore, November 2026</figcaption>
@@ -312,6 +323,10 @@
       <figure>
         <img src="images/gallery/2023-cisbat-lausanne.jpg" alt="Poster presentation at CISBAT 2023" loading="lazy"/>
         <figcaption><strong>CISBAT 2023</strong> · Lausanne, Switzerland, September 2023</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery/conference-evening.jpg" alt="Evening by Lake Geneva at CISBAT 2023" loading="lazy"/>
+        <figcaption><strong>CISBAT 2023</strong> · Lake Geneva, Lausanne, September 2023</figcaption>
       </figure>
       <figure>
         <img src="images/gallery/2023-scem-hsinchu.jpg" alt="Lab members at the 27th SCEM" loading="lazy"/>
@@ -350,10 +365,6 @@
         <figcaption><strong>Reunion with alumni</strong> · Vietnam</figcaption>
       </figure>
       <figure>
-        <img src="images/gallery/conference-evening.jpg" alt="Evening with students after a conference" loading="lazy"/>
-        <figcaption><strong>After the conference</strong></figcaption>
-      </figure>
-      <figure>
         <img src="images/gallery/lab-graduation-early.jpg" alt="Graduation photo with early lab members" loading="lazy" style="object-position:50% 20%"/>
         <figcaption><strong>Graduation</strong> · NTU</figcaption>
       </figure>
@@ -361,6 +372,8 @@
         <img src="images/gallery/lab-early-days.jpg" alt="Early lab members" loading="lazy"/>
         <figcaption><strong>Early lab members</strong></figcaption>
       </figure>
+    </div>
+    <div class="car-meta"><span class="car-count"></span><button class="car-toggle" type="button">Pause</button></div>
     </div>
   </div>
 
@@ -786,5 +799,34 @@
 </div>
 
 <footer>© 2026 Ying-Chieh Chan · Department of Civil Engineering, National Taiwan University</footer>
+<script>
+(function(){
+  var root=document.getElementById('lab-carousel'); if(!root) return;
+  var track=root.querySelector('.gallery'), items=track.querySelectorAll('figure');
+  var count=root.querySelector('.car-count'), toggle=root.querySelector('.car-toggle');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var playing=!reduce, hover=false, visible=false, timer=null;
+  function step(){ return items[0].getBoundingClientRect().width+14; }
+  function perView(){ return Math.max(1,Math.round(track.clientWidth/step())); }
+  function idx(){ return Math.round(track.scrollLeft/step()); }
+  function update(){ var i=idx(), n=perView(); var e=Math.min(i+n,items.length); count.textContent=(e>i+1?(i+1)+'\u2013'+e:(i+1))+' / '+items.length; }
+  function go(d){ var max=track.scrollWidth-track.clientWidth-4;
+    if(d>0 && track.scrollLeft>=max) track.scrollTo({left:0});
+    else if(d<0 && track.scrollLeft<=4) track.scrollTo({left:track.scrollWidth});
+    else track.scrollBy({left:d*step()}); }
+  function tick(){ if(playing && !hover && visible && !document.hidden) go(1); }
+  root.querySelector('.car-prev').onclick=function(){ go(-1); };
+  root.querySelector('.car-next').onclick=function(){ go(1); };
+  toggle.onclick=function(){ playing=!playing; toggle.textContent=playing?'Pause':'Play'; };
+  if(reduce) toggle.textContent='Play';
+  ['mouseenter','focusin','touchstart'].forEach(function(e){ root.addEventListener(e,function(){hover=true;},{passive:true}); });
+  ['mouseleave','focusout','touchend'].forEach(function(e){ root.addEventListener(e,function(){hover=false;},{passive:true}); });
+  track.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){go(1);e.preventDefault();} if(e.key==='ArrowLeft'){go(-1);e.preventDefault();} });
+  track.addEventListener('scroll',function(){ window.requestAnimationFrame(update); },{passive:true});
+  window.addEventListener('resize',update);
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(en){ visible=en[0].isIntersecting; },{threshold:0.4}).observe(root); } else visible=true;
+  update(); timer=setInterval(tick,5000);
+})();
+</script>
 </body>
 </html>
