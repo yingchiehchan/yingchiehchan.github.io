@@ -41,6 +41,12 @@
 
     /* SECTION HEADER */
     .group-section { margin-bottom: 52px; }
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .gallery figure { margin: 0; background: var(--white); border: 1px solid var(--border); }
+    .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .gallery figcaption { padding: 10px 14px; font-size: 0.78rem; color: var(--gray); }
+    .gallery figcaption strong { color: var(--dark); font-weight: 600; }
+    @media (max-width: 700px) { .gallery { grid-template-columns: 1fr; } }
     .group-section-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
     .group-section-header::after { content: ''; display: block; width: 32px; height: 2px; background: var(--navy); margin-bottom: -11px; }
     .group-section-header h2 { font-size: 1.3rem; font-weight: 700; color: var(--dark); letter-spacing: -0.02em; }
@@ -154,6 +160,7 @@
 <div class="jump-bar">
   <div class="jump-bar-inner">
     <a class="jump-btn" href="#current">Current Members</a>
+    <a class="jump-btn" href="#lab-life">Lab Life</a>
     <a class="jump-btn" href="#alumni-phd">PhD Alumni</a>
     <a class="jump-btn" href="#alumni-master">Master's Alumni</a>
     <a class="jump-btn" href="#alumni-undergrad">Undergrad Alumni</a>
@@ -269,6 +276,31 @@
       <div class="member-card"><div class="member-info"><div><span class="member-name">Tran Cao Hoang Long</span></div></div></div>
     </div>
 
+  </div>
+
+  <!-- LAB LIFE -->
+  <div class="group-section" id="lab-life">
+    <div class="group-section-header">
+      <h2>Lab Life</h2>
+    </div>
+    <div class="gallery">
+      <figure>
+        <img src="images/gallery/2026-asim-singapore.jpg" alt="Lab members at ASim 2026 in Singapore" loading="lazy"/>
+        <figcaption><strong>ASim 2026</strong> · Singapore, November 2026</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery/2026-iaqvec-la.jpg" alt="Lab members at IAQVEC 2026 in Los Angeles" loading="lazy"/>
+        <figcaption><strong>IAQVEC 2026</strong> · Los Angeles, May 2026</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery/2025-cobee-eindhoven.jpg" alt="Prof. Chan and a student at COBEE 2025 in Eindhoven" loading="lazy"/>
+        <figcaption><strong>COBEE 2025</strong> · Eindhoven, Netherlands, July 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery/2024-chiangmai.jpg" alt="Lab members visiting Chiang Mai University, Thailand" loading="lazy" style="object-position:50% 78%"/>
+        <figcaption><strong>Visit to Chiang Mai University</strong> · Chiang Mai, Thailand, November 2024</figcaption>
+      </figure>
+    </div>
   </div>
 
   <!-- PhD ALUMNI -->
